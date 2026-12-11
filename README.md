@@ -1,18 +1,18 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 02 December 2026 - To: 09 December 2026
+From: 03 December 2026 - To: 10 December 2026
 
-Total Time: 27 hrs 24 mins
+Total Time: 26 hrs 29 mins
 
-Java              15 hrs 44 mins        ░░░░░░░░░░░░░░▓██████████   57.35 %
-XML               3 hrs 25 mins         ░░░██████████████████████   12.46 %
-Markdown          3 hrs 19 mins         ░░░██████████████████████   12.11 %
-C++               1 hr 21 mins          ░▓███████████████████████   04.96 %
-Python            56 mins               ░████████████████████████   03.40 %
-Git Config        38 mins               ▒████████████████████████   02.32 %
-TOML              37 mins               ▒████████████████████████   02.30 %
-GitIgnore file    23 mins               ▓████████████████████████   01.40 %
+Java              15 hrs 44 mins        ░░░░░░░░░░░░░░▒██████████   59.33 %
+XML               3 hrs 25 mins         ░░░▓█████████████████████   12.89 %
+Markdown          3 hrs 8 mins          ░░░██████████████████████   11.82 %
+C++               1 hr 21 mins          ░▓███████████████████████   05.13 %
+Python            52 mins               ▒████████████████████████   03.29 %
+TOML              30 mins               ▓████████████████████████   01.93 %
+GitIgnore file    23 mins               ▓████████████████████████   01.45 %
+YAML              20 mins               ▓████████████████████████   01.29 %
 ```
 
 <!--END_SECTION:waka-->
