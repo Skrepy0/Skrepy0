@@ -1,18 +1,18 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 17 December 2026 - To: 24 December 2026
+From: 18 December 2026 - To: 25 December 2026
 
-Total Time: 13 hrs 37 mins
+Total Time: 12 hrs 20 mins
 
-Markdown          3 hrs 58 mins         ░░░░░░▒██████████████████   27.22 %
-TypeScript        2 hrs 4 mins          ░░░▒█████████████████████   14.24 %
-Git Config        1 hr 40 mins          ░░░██████████████████████   11.53 %
-Python            1 hr 32 mins          ░░▒██████████████████████   10.51 %
-C++               1 hr 5 mins           ░░███████████████████████   07.51 %
-Other             57 mins               ░▒███████████████████████   06.59 %
-Vue               39 mins               ░████████████████████████   04.46 %
-JSON              36 mins               ░████████████████████████   04.18 %
+Markdown          2 hrs 40 mins         ░░░░░████████████████████   19.71 %
+C++               2 hrs 20 mins         ░░░░▓████████████████████   17.25 %
+TypeScript        1 hr 32 mins          ░░▒██████████████████████   11.30 %
+Git Config        1 hr 23 mins          ░░▒██████████████████████   10.19 %
+Other             1 hr 16 mins          ░░▓██████████████████████   09.31 %
+JSON              47 mins               ░▓███████████████████████   05.81 %
+PowerShell        41 mins               ░▓███████████████████████   05.07 %
+Groovy            33 mins               ░████████████████████████   04.05 %
 ```
 
 <!--END_SECTION:waka-->
